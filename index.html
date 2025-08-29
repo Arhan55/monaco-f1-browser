@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Monaco F1 – Ferrari (Browser Build)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hud" class="hud">
+    <div class="panel">
+      <div class="row"><span class="label">Speed</span><span id="hud-speed" class="value">0 km/h</span></div>
+      <div class="row"><span class="label">Lap</span><span id="hud-lap" class="value">0</span></div>
+      <div class="row"><span class="label">Current</span><span id="hud-current" class="value">0:00.000</span></div>
+      <div class="row"><span class="label">Best</span><span id="hud-best" class="value">—</span></div>
+    </div>
+    <div class="help">Camera: <b>C</b> (Chase/Nose/TV/Free) • Reset: <b>R</b> • Drive: <b>W/S</b> + <b>A/D</b> or Arrow keys</div>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- Three.js CDN (no build tools needed) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.164.1/examples/js/controls/OrbitControls.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

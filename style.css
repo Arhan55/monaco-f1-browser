@@ -1,0 +1,14 @@
+html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #8aa1b4; font-family: system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+#gameCanvas { width: 100vw; height: 100vh; display:block; }
+
+.hud { position: fixed; inset: 0; pointer-events: none; display:flex; flex-direction:column; }
+.hud .panel { margin-left: auto; margin-top: 12px; margin-right: 12px; background: rgba(0,0,0,0.6); color:#fff; border-radius: 16px; padding: 10px 12px; min-width: 180px; box-shadow: 0 4px 16px rgba(0,0,0,0.35); }
+.hud .row { display:flex; justify-content: space-between; gap: 12px; font-variant-numeric: tabular-nums; }
+.hud .label { opacity: 0.75; font-size: 12px; }
+.hud .value { font-weight: 600; }
+.hud .help { margin-top: auto; margin-bottom: 14px; align-self: center; background: rgba(0,0,0,0.6); color:#fff; padding: 6px 12px; border-radius: 16px; font-size: 14px; box-shadow: 0 4px 16px rgba(0,0,0,0.35); }
+
+/* Mobile hint */
+@media (max-width: 768px) {
+  .hud .help { font-size: 12px; }
+}
